@@ -72,13 +72,16 @@ On the first launch, if `config.json` does not exist, a setup window appears whe
 
 ```json
 {
-  "scale": 0.25,
+  "scale": 1,
   "speed": 2,
   "blink_chance": 0.03,
   "happy_time": 1500,
-  "jump_height": 40,
+  "jump_height": 50,
   "chase_cursor": true,
-  "language": "en"
+  "language": "en",
+  "meow_file": "meow.mp3",
+  "meow_auto": true,
+  "meow_chance": 0.02
 }
 ```
 
