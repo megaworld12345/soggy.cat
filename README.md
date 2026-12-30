@@ -176,6 +176,8 @@ Other mods: https://github.com/megaworld12345/soggy.cat/discussions/categories/m
 
 Troubles with creating mods?: https://github.com/megaworld12345/soggy.cat/discussions/categories/help-me-with-mod
 
+> If a mod appears in the discussions that could harm your computer or cause it to break completely, please report it immediately. The author assumes no responsibility for any damage to your computer or other equipment. Use only popular and verified mods. Best wishes, MEGAWORLD12345
+
 ## Troubleshooting
 
 **The cat is too big / covers the whole screen**  
