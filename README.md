@@ -172,6 +172,10 @@ The `t` argument is the translation function from `i18n` — you can use it if y
 | `love.py` | Spawns floating hearts when the cat is petted. Menu: "Hearts" |
 | `crazy.py` | Toggles "Crazy Soggy" mode — the cat jumps and bounces off screen edges, accelerating over time. Menu: "Crazy Soggy" |
 
+Other mods: https://github.com/megaworld12345/soggy.cat/discussions/categories/mod-releases
+
+Troubles with creating mods?: https://github.com/megaworld12345/soggy.cat/discussions/categories/help-me-with-mod
+
 ## Troubleshooting
 
 **The cat is too big / covers the whole screen**  
