@@ -1,0 +1,49 @@
+title: "[Mod] "
+labels: ["mod"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share your mod for Soggy Cat.
+        Put your `.py` file into the `mods/` folder to use it.
+  - type: input
+    id: mod_name
+    attributes:
+      label: Mod name
+      placeholder: "Crazy Soggy"
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Author
+      placeholder: "@username"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      placeholder: "What does this mod do?"
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: Mod code (mods/your_mod.py)
+      render: python
+      placeholder: |
+        def setup(cat):
+            ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Soggy Cat version
+      placeholder: "1.0"
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots / Video
+      placeholder: "Drag and drop images or links here"
